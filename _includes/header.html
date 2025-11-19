@@ -1,0 +1,13 @@
+<header class="site-header">
+  <div class="container" style="display:flex; align-items:center; justify-content:space-between; gap:1rem;">
+    <a href="{{ '/' | relative_url }}" aria-label="Accueil">
+      <img src="{{ '/assets/img/logo-merci.svg' | relative_url }}" alt="MERCI" width="52" height="52">
+    </a>
+    <nav aria-label="Principale">
+      {% assign nav = site.nav %}
+      {% for item in nav %}
+        <a href="{{ item.url | relative_url }}">{{ item.title }}</a>
+      {% endfor %}
+    </nav>
+  </div>
+</header>

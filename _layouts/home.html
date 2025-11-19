@@ -1,0 +1,27 @@
+---
+layout: base
+---
+<section class="hero">
+  <div class="halo"></div>
+  <div class="container">
+    <div style="display:flex; gap:1rem; align-items:center; flex-wrap:wrap">
+      <img src="{{ '/assets/img/logo-merci.svg' | relative_url }}" alt="MERCI" width="92" height="92" loading="lazy">
+      <div>
+        <h1>MERCI — Ministère d’Encouragement et de Rédemption en Christ pour l’Impact</h1>
+        <p>Voix du Royaume, leadership biblique, DevOps pour Dieu et outils pratiques pour impacter votre génération.</p>
+        <p>
+          <a class="btn" href="{{ '/voix/' | relative_url }}">Lire les articles</a>
+          <a class="btn secondary" href="{{ '/shop/' | relative_url }}">Shop</a>
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<h2 class="primary">Dernières publications</h2>
+<div class="grid">
+  {% assign all = site.voix | concat: site.bible | concat: site.devops | concat: site.pm | concat: site.coaching | concat: site.annonces | sort: 'date' | reverse %}
+  {% for post in all limit:6 %}
+    {% include card.html item=post %}
+  {% endfor %}
+</div>

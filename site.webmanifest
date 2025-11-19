@@ -1,0 +1,14 @@
+{
+  "name": "MERCI",
+  "short_name": "MERCI",
+  "icons": [
+    {
+      "src": "/assets/img/logo-merci.svg",
+      "sizes": "256x256",
+      "type": "image/svg+xml"
+    }
+  ],
+  "theme_color": "#2A52BE",
+  "background_color": "#FFFFFF",
+  "display": "standalone"
+}

@@ -1,0 +1,7 @@
+<div style="display:flex; gap:.5rem; flex-wrap:wrap">
+  {% assign p = include.product %}
+  <a class="btn" {% if p.chariow_link %}href="{{ p.chariow_link }}"{% else %}disabled{% endif %} target="_blank" rel="noopener">Acheter sur Chariow</a>
+  <a class="btn secondary" {% if p.momo_orange_link %}href="{{ p.momo_orange_link }}"{% else %}disabled{% endif %} target="_blank" rel="noopener">Payer Orange Money</a>
+  <a class="btn secondary" {% if p.momo_mtn_link %}href="{{ p.momo_mtn_link }}"{% else %}disabled{% endif %} target="_blank" rel="noopener">Payer MTN MoMo</a>
+  <a class="btn" {% if p.crypto_link %}href="{{ p.crypto_link }}"{% else %}disabled{% endif %} target="_blank" rel="noopener">Payer en Crypto</a>
+</div>

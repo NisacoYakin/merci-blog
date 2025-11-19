@@ -1,0 +1,21 @@
+- id: ebook-1
+  title: "E-book 1 : Voix du Royaume"
+  price_fcfa: 5000
+  cover: /assets/img/products/ebook1.jpg
+  description: "Méditations et exhortations pour fortifier la foi au quotidien."
+  chariow_link: "https://chariow.com/checkout/EXEMPLE"
+  momo_orange_link: "https://orange.money/pay/EXEMPLE"
+  momo_mtn_link: "https://mtn.momo/pay/EXEMPLE"
+  crypto_link: "https://commerce.coinbase.com/checkout/EXEMPLE"
+  file_demo: /downloads/extrait-ebook1.pdf
+
+- id: ebook-2
+  title: "E-book 2 : DevOps pour Dieu"
+  price_fcfa: 7000
+  cover: /assets/img/products/ebook2.jpg
+  description: "Pratiques DevOps appliquées au ministère : productivité, CI/CD, cloud."
+  chariow_link: ""
+  momo_orange_link: ""
+  momo_mtn_link: ""
+  crypto_link: ""
+  file_demo: /downloads/extrait-ebook2.pdf

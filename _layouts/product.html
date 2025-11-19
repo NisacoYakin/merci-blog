@@ -1,0 +1,18 @@
+---
+layout: base
+---
+<article>
+  <p class="breadcrumb"><a href="{{ '/' | relative_url }}">Accueil</a> • <a href="{{ '/shop/' | relative_url }}">Shop</a></p>
+  <h1>{{ page.title }}</h1>
+  <div style="display:grid; gap:1rem; grid-template-columns: 320px 1fr">
+    <img src="{{ page.cover | relative_url }}" alt="" loading="lazy" style="border-radius:1rem; border:1px solid #e5e7eb">
+    <div>
+      <p><strong>Prix:</strong> {{ page.price_fcfa }} FCFA</p>
+      <p>{{ page.description }}</p>
+      {% include buy-buttons.html product=page %}
+      {% if page.file_demo %}
+        <p><a href="{{ page.file_demo | relative_url }}" class="btn">Télécharger un extrait (PDF)</a></p>
+      {% endif %}
+    </div>
+  </div>
+</article>

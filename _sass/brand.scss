@@ -1,0 +1,11 @@
+:root{
+  --blue:#2A52BE;
+  --gold:#FFD700;
+  --white:#FFFFFF;
+  --ink:#0F172A;
+}
+a { color: var(--blue); }
+.primary { color: var(--blue); }
+.gold { color: var(--gold); }
+.bg-blue { background: var(--blue); color: var(--white); }
+.bg-gold { background: var(--gold); color: #111; }

@@ -1,0 +1,71 @@
+title: "MERCI"
+description: "Ministère d’Encouragement et de Rédemption en Christ pour l’Impact"
+lang: fr
+url: ""   # à définir si domaine custom
+baseurl: ""
+
+theme: null
+
+markdown: kramdown
+permalink: /:categories/:year/:month/:day/:title/
+
+# Plugins supportés par GitHub Pages
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-seo-tag
+  - jekyll-paginate
+  - jekyll-include-cache
+
+paginate: 9
+paginate_path: "/page:num/"
+
+# Collections (sections)
+collections:
+  voix:
+    output: true
+    permalink: /voix/:title/
+  bible:
+    output: true
+    permalink: /bible/:title/
+  devops:
+    output: true
+    permalink: /devops/:title/
+  pm:
+    output: true
+    permalink: /pm/:title/
+  downloads:
+    output: true
+    permalink: /downloads/:title/
+  coaching:
+    output: true
+    permalink: /coaching/:title/
+  annonces:
+    output: true
+    permalink: /annonces/:title/
+
+defaults:
+  - scope: {path: ""}
+    values:
+      layout: post
+      author: "MERCI"
+      image: /assets/img/og.jpg
+
+# Navigation (ordre figé)
+nav:
+  - {title: "Voix du Royaume", url: "/voix/"}
+  - {title: "Bible & Leadership", url: "/bible/"}
+  - {title: "DevOps pour Dieu", url: "/devops/"}
+  - {title: "PM du Royaume", url: "/pm/"}
+  - {title: "Téléchargements utiles", url: "/downloads/"}
+  - {title: "Coaching & Rendez-vous", url: "/coaching/"}
+  - {title: "Annonces & Témoignages", url: "/annonces/"}
+  - {title: "Shop", url: "/shop/"}
+
+# SEO
+social:
+  name: MERCI
+  links: []
+
+# Include folders
+include: ["_pages", "shop"]

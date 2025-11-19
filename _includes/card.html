@@ -1,0 +1,10 @@
+<div class="card">
+  {% if include.item.cover %}
+    <img src="{{ include.item.cover | relative_url }}" alt="" loading="lazy">
+  {% endif %}
+  <div class="card-body">
+    <h3 style="margin:.25rem 0"><a href="{{ include.item.url | relative_url }}">{{ include.item.title }}</a></h3>
+    {% if include.item.description %}<p>{{ include.item.description }}</p>{% endif %}
+    <p><small>{{ include.item.date | date: "%d %b %Y" }}</small></p>
+  </div>
+</div>
